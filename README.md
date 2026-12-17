@@ -85,3 +85,33 @@ The output APK will be generated at:
 ```bash
 ./gradlew installDebug
 ```
+
+Screen Recording: https://drive.google.com/file/d/12sos41K9nc-ly-NM_vorjvYlwHp019Hj/view?usp=sharing
+
+Screen shots: 
+
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b8763985-ab00-4692-9876-92b0d7bc3ae6" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/2747c2b4-ff05-49e9-af3f-bbcce70ac0ac" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/e97df0d5-4b23-4e82-995d-0898cace5477" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b2f3478f-a13d-4690-826e-9a1d6595c73a" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/51a64a0a-781b-49e5-a123-cb96dfcf1dee" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/86935c71-2561-4e88-8a69-0a89a020fddc" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/3aa923ca-0151-49e6-b3cc-e1f3e442e552" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/f34b45cf-81ba-4ad1-99c7-217d341bb87f" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/40de5edd-55e8-4501-8d1f-31e8b10f9344" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/af229442-c99a-42e6-b470-bef9438589ad" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b5329a8d-d539-4f1b-b01b-9bc28d344f59" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
